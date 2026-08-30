@@ -3,147 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Установка VK на iPhone</title>
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+<title>VK — установка</title>
+<style>
     body {
         margin: 0;
-        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", Arial, sans-serif;
+        padding: 40px 20px;
+        font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+        text-align: center;
         background: #f5f5f7;
         color: #111;
     }
     .container {
         max-width: 500px;
         margin: 0 auto;
-        padding: 35px 20px 50px;
-        text-align: center;
-    }
-    .icon {
-        width: 90px;
-        height: 90px;
-        margin: 10px auto 20px;
-        border-radius: 22px;
-        background: #0077ff;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: white;
-        font-size: 42px;
-        font-weight: 700;
-        box-shadow: 0 8px 25px rgba(0,0,0,0.12);
     }
     h1 {
         font-size: 28px;
-        margin: 10px 0 8px;
-    }
-    .version {
-        color: #777;
-        font-size: 16px;
         margin-bottom: 30px;
     }
-    .card {
-        background: white;
-        border-radius: 18px;
-        padding: 22px;
-        text-align: left;
-        box-shadow: 0 3px 15px rgba(0,0,0,0.06);
-        margin-bottom: 20px;
-    }
-    .card h2 {
-        font-size: 20px;
-        margin-top: 0;
-    }
-    .card p {
-        font-size: 16px;
-        line-height: 1.5;
-        color: #444;
-    }
     .install {
-        display: block;
+        display: inline-block;
+        padding: 15px 40px;
         background: #0077ff;
         color: white;
         text-decoration: none;
-        font-size: 19px;
+        border-radius: 12px;
+        font-size: 18px;
         font-weight: 600;
-        padding: 17px;
-        border-radius: 14px;
-        margin: 25px 0;
-        box-shadow: 0 7px 18px rgba(0,119,255,0.25);
     }
-    .steps {
-        text-align: left;
-    }
-    .step {
-        margin: 18px 0;
-        font-size: 16px;
-        line-height: 1.45;
-    }
-    .number {
-        display: inline-flex;
-        width: 28px;
-        height: 28px;
-        align-items: center;
-        justify-content: center;
-        border-radius: 50%;
-        background: #0077ff;
-        color: white;
-        font-weight: 600;
-        margin-right: 8px;
-    }
-    .note {
-        font-size: 14px;
+    .info {
+        margin-top: 20px;
+        font-size: 15px;
         color: #777;
-        line-height: 1.5;
-        margin-top: 25px;
     }
 </style>
 </head>
 <body>
 <div class="container">
-<div class="icon">VK</div>
-<h1>Установка приложения на iPhone</h1>
-<div class="version">
-    VK — версия 8.183
-</div>
-<div class="card">
-    <h2>Как установить VK</h2>
-    <div class="steps">
-        <div class="step">
-            <span class="number">1</span>
-            Нажмите кнопку <b>«Установить VK»</b>.
-        </div>
-        <div class="step">
-            <span class="number">2</span>
-            В появившемся окне iPhone подтвердите установку приложения.
-        </div>
-        <div class="step">
-            <span class="number">3</span>
-            Дождитесь окончания установки.
-        </div>
-        <div class="step">
-            <span class="number">4</span>
-            После установки откройте VK с рабочего стола iPhone.
-        </div>
-    </div>
+<h1>VK</h1>
+<div>
+    Установка приложения на iPhone
 </div>
 <a class="install"
-   href="itms-services://?action=download-manifest&url=https://github.com/bosskin-pro/vk-ipa/raw/refs/heads/main/manifest.plist">
-    Установить VK
+   href="itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/bosskin-pro/vk-ipa/main/manifest.plist">
+    Установить
 </a>
-<div class="card">
-    <h2>Важно</h2>
-    <p>
-        Установка выполняется непосредственно на iPhone.
-        Если iOS попросит подтвердить доверие к разработчику,
-        откройте настройки устройства и выполните предложенные действия.
-    </p>
-</div>
-<div class="note">
-    VK 8.183<br>
-    Установка приложения на iPhone
+<div class="info">
+    Нажмите «Установить» и дождитесь окончания установки.
 </div>
 </div>
 </body>
